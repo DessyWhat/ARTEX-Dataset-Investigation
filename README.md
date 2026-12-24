@@ -18,7 +18,6 @@ data contains, where it came from, and what marks it out.
 | [`data/`](data/README.md) | Raw and processed dataset artifacts |
 | [`analysis/`](analysis/README.md) | KQL queries and notebooks used in the investigation |
 | [`iocs/`](iocs/README.md) | Indicators — network IOCs and tells of fabrication |
-| [`scripts/`](scripts/README.md) | Helper scripts (download, parse, normalise) |
 | [`reports/`](reports/README.md) | Write-ups and findings |
 | [`notes/`](notes/README.md) | Working notes and open questions |
 
