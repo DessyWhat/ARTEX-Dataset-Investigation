@@ -1,0 +1,4 @@
+// Lab 01 — Office/Teams activity mentioning l.mansour.
+// Result: the account was added to the Mizan Chain Teams chat.
+OfficeActivity
+| find "l.mansour"
