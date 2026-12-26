@@ -1,0 +1,5 @@
+// Lab 01 — which devices the two created accounts logged into.
+// Result: ws07, dc01, ws06, fs01 (corp.mizanchain.com)
+DeviceLogonEvents
+| where AccountName contains "o.haddad" or AccountName contains "l.mansour"
+| distinct DeviceName

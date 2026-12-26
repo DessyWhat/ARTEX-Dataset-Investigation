@@ -1,0 +1,5 @@
+// Lab 01 — how many logons came from the two created accounts.
+// Result: 68
+DeviceLogonEvents
+| where AccountName contains "o.haddad" or AccountName contains "l.mansour"
+| summarize count()

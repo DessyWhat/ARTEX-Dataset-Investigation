@@ -1,0 +1,4 @@
+// Lab 01 — accounts created in the Mizan Chain environment.
+// Result: o.haddad, l.mansour
+IdentityDirectoryEvents
+| where ActionType contains "User Account Created"
